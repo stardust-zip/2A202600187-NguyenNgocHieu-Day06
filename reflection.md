@@ -1,6 +1,7 @@
 # Reflection Cá Nhân
 
-**Họ và tên:** [Điền tên của bạn]
+**Họ và tên:** Nguyễn Ngọc Hiếu
+**Mã số:** 2A202600187
 **Nhóm:** 08
 **Vai trò trong dự án:** Backend / Database & DevOps Engineer
 
